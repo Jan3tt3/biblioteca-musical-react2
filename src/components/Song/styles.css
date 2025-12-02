@@ -1,0 +1,54 @@
+.song-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.song-main {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap: 12px;
+}
+
+.song-title {
+  margin:0;
+  font-size:1rem;
+  color:#111827;
+}
+
+.song-artist {
+  margin:4px 0 0;
+  font-size:0.875rem;
+  color:#6b7280;
+}
+
+.song-duration {
+  font-size:0.9rem;
+  color:#374151;
+  min-width:54px;
+  text-align:right;
+}
+
+.song-actions {
+  display:flex;
+  justify-content:flex-end;
+}
+
+.btn-add {
+  background:#1db954;
+  color:white;
+  border: none;
+  padding:8px 10px;
+  border-radius:6px;
+  cursor:pointer;
+  font-weight:600;
+}
+.btn-add:disabled {
+  opacity:0.6;
+  cursor:not-allowed;
+}
